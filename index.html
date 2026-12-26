@@ -2177,6 +2177,145 @@
                 display: none !important;
             }
         }
+        /* ======================================================================
+           OPTIMASI MOBILE (RAPI, RINGKAS, TIDAK PERLU SCROLL TERLALU PANJANG)
+           ====================================================================== */
+        @media (max-width: 640px) {
+            html {
+                font-size: 14.5px;
+            }
+            .container {
+                padding: 0 14px;
+            }
+            .nav-inner {
+                min-height: 58px;
+                gap: 8px;
+            }
+            .brand-logo {
+                width: 36px;
+                height: 36px;
+                border-radius: 10px;
+            }
+            .brand-title {
+                font-size: 0.88rem;
+                max-width: 170px;
+            }
+            .brand-sub {
+                font-size: 0.68rem;
+            }
+            .hero {
+                padding: 28px 0 34px;
+            }
+            .hero-grid {
+                gap: 20px;
+            }
+            .hero-badge-row {
+                gap: 6px;
+                margin-bottom: 12px;
+            }
+            .hero-title {
+                font-size: 1.55rem;
+                line-height: 1.22;
+                margin-bottom: 10px;
+            }
+            .hero-subtitle {
+                font-size: 0.9rem;
+                line-height: 1.5;
+                margin-bottom: 18px;
+            }
+            .hero-cta {
+                gap: 8px;
+                margin-bottom: 16px;
+            }
+            .hero-cta .btn,
+            .btn-lg {
+                padding: 10px 16px;
+                font-size: 0.88rem;
+                min-height: 40px;
+            }
+            .hero-chips {
+                gap: 8px;
+            }
+            .hero-chip {
+                font-size: 0.76rem;
+                padding: 6px 10px;
+                border-radius: 9px;
+            }
+            .hero-card {
+                padding: 16px;
+                border-radius: 18px;
+            }
+            .hero-card-header {
+                padding: 14px 12px;
+                margin-bottom: 12px;
+                border-radius: 13px;
+            }
+            .hero-card-heading {
+                font-size: 1.08rem;
+            }
+            .hero-mini-stats {
+                gap: 8px;
+                margin-bottom: 12px;
+            }
+            .mini-stat {
+                padding: 10px 6px;
+                border-radius: 11px;
+            }
+            .mini-stat strong {
+                font-size: 1.18rem;
+            }
+            .mini-stat span {
+                font-size: 0.7rem;
+            }
+            .section {
+                padding: 36px 0;
+            }
+            .section-header {
+                margin-bottom: 22px;
+            }
+            .section-title {
+                font-size: 1.38rem;
+                margin: 8px 0 8px;
+            }
+            .section-desc {
+                font-size: 0.88rem;
+            }
+            .card {
+                padding: 16px;
+                border-radius: 15px;
+            }
+            .cards-grid-4,
+            .cards-grid-3,
+            .cards-grid-2,
+            .profile-grid {
+                gap: 12px;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+            .stat-tile {
+                padding: 12px 10px;
+            }
+            .admin-content {
+                padding: 14px;
+            }
+            .admin-metrics-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+                margin-bottom: 14px;
+            }
+            .metric-card {
+                padding: 12px 8px;
+                border-radius: 12px;
+            }
+            .metric-card strong {
+                font-size: 1.35rem;
+            }
+            .preview-banner {
+                display: none !important;
+            }
+        }
     </style>
 </head>
 
@@ -5855,9 +5994,6 @@
         }
 
         document.addEventListener('DOMContentLoaded', function () {
-            if (!IS_GAS) {
-                document.getElementById('previewBanner').classList.remove('hidden');
-            }
             hydrateStaticIcons();
             applyAppLogo('');
             bindEvents();
