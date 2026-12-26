@@ -2915,10 +2915,7 @@
                     Kembali ke Halaman Utama
                 </button>
             </form>
-            <div id="loginDemoHint" class="hidden"
-                style="margin-top:16px; padding:10px 12px; border-radius:12px; background:var(--bg-sky-soft); color:var(--sky-700); font-size:0.8rem; text-align:center;">
-                Akun Demo Preview: <strong>admin</strong> / <strong>admin123</strong>
-            </div>
+            <div id="loginDemoHint" class="hidden" style="display:none !important;"></div>
         </div>
     </div>
 
@@ -4768,7 +4765,8 @@
            AUTENTIKASI & NAVIGASI PANEL ADMIN
            ====================================================================== */
         function openAdminEntry() {
-            document.getElementById('loginDemoHint').classList.toggle('hidden', IS_GAS);
+            var hintEl = document.getElementById('loginDemoHint');
+            if (hintEl) hintEl.classList.add('hidden');
             if (state.adminToken) {
                 callServer('adminVerifySession', [state.adminToken], function (res) {
                     state.adminUser = res.data;
